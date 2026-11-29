@@ -353,6 +353,13 @@ def tia(cx=540, cy=900, s=1.0, mood="shout", hold=None):
                   '<path d="M 820 700 L 900 700 L 920 960 L 800 960 Z" fill="#f4f6f8" stroke="#c7ccd3" stroke-width="5"/>'
                   '<rect x="820" y="760" width="80" height="60" fill="#2d7fd1"/><rect x="842" y="660" width="36" height="44" rx="6" fill="#e10600"/>'
                   '</g><ellipse cx="850" cy="910" rx="44" ry="34" fill="url(#skin)"/>')
+    elif hold == "pecho":
+        # puño cerrado apretado sobre el centro del pecho, cara pálida y gotas de sudor (Parte 14)
+        extra += ('<path d="M 690 1160 C 700 1260, 640 1290, 575 1270" stroke="#5b2d7a" stroke-width="70" fill="none" stroke-linecap="round"/>'
+                  '<ellipse cx="555" cy="1255" rx="52" ry="44" fill="url(#skin)" stroke="#b98a66" stroke-width="5"/>'
+                  '<path d="M 520 1240 L 590 1240 M 520 1262 L 590 1262" stroke="#b98a66" stroke-width="5"/>'
+                  '<ellipse cx="540" cy="880" rx="108" ry="130" fill="#dfe6ee" opacity="0.35"/>'
+                  + "".join(f'<ellipse cx="{x}" cy="{y}" rx="9" ry="15" fill="#bfe6ff" opacity="0.9"/>' for x, y in ((455, 820), (628, 840), (470, 930), (612, 945))))
     return _woman(cx, cy, s, body, curls, front, mood, extra, earrings="#e0b52a")
 
 

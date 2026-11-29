@@ -142,6 +142,17 @@ Mochila: + TU TÍO · - SECRETO.
 Marcador: si en la 12 ganó A → HUGO −1.
 Correcta: B. Lección: hemorragia → presión directa y firme sobre la herida, sin soltar; después, revisar la vacuna del tétanos.
 
+## Parte 14 · La radio — HORA 100 — APROBADO (autorización fija del responsable, 20/11/2026) — escrito por la tarea el 29/11 desde el esqueleto
+Apertura A (incorrecta en la 13): «Le aprietas el cinturón. El brazo se le pone frío y morado, y la sangre sigue saliendo. Lo sueltas y aprietas la camiseta contra el corte con las dos manos, fuerte, sin soltar. Por fin para.»
+Apertura B (correcta en la 13): «Tiras el cinturón. Aprietas la camiseta contra el corte con las dos manos, fuerte, sin soltar. Diez minutos. La sangre deja de gotear. "Mañana, a mirar lo del tétanos".»
+Gancho: TU TÍA SE AGARRA EL PECHO.|«ES ANSIEDAD», DICEN.
+Historia: «Lo subís a casa a oscuras. Nadie os ha visto. Hora cien. Don Ramón baja con la radio pegada a la oreja: "Escuchad". Una voz entre la estática: "Furgonetas sin identificar recogen personas en el polideportivo. No entreguen a sus familiares". Tu tío, desde el sofá: "Te lo dije". Tu tía se levanta de golpe. Pálida, sudando. El puño en el pecho: "Me aprieta… como si me sentaran encima". Y le baja al brazo. Tu cuñado le da una bolsa de papel: "Es ansiedad. Respira aquí dentro, que se te pasa". Pueden ser los nervios. O puede ser el corazón. Decides tú. A: es ansiedad, que respire en la bolsa. B: tratarlo como un posible infarto: reposo y pedir ayuda ya. Comenta A o B.»
+ESCALADA (si en la 13 ganó A): «Y el brazo de tu tío sigue frío.»
+SUSPENSO: «Y la radio termina: "Por falta de camas, los hospitales empiezan a dar altas". Tu abuela sigue allí.»
+Mochila: + TU TÍO · + RADIO · - SECRETO · - CASI SIN COMIDA.
+Marcador: si en la 13 ganó A → sin cambio (el tío no está en el marcador).
+Correcta: B. Lección: dolor torácico → tratarlo como un infarto hasta que se demuestre lo contrario; reposo y pedir ayuda ya.
+
 ## Esqueleto Partes 14–21 (aprobado por autorización fija del 20/11/2026)
 Lecciones: las del plan aprobado el 13/11 (sin añadir nada). La tarea escribe el guion completo de cada parte con este esqueleto, la norma del hilo conductor y la estructura de siempre (≤ 1.000 caracteres), lo añade aquí como «APROBADO (autorización fija)» y lo produce.
 HILO (no cambiar): unos desconocidos con furgonetas sin identificar se llevan de noche a mayores y dependientes del polideportivo prometiendo a las familias «una residencia con luz» a cambio de dinero. Es una estafa. El tío lo descubrió, se tiró de la furgoneta (13) y se esconde en casa. Se resuelve en la 19.
