@@ -1,7 +1,7 @@
 {
   "temporada": "t1",
   "titulo": "72 horas sin luz",
-  "ultima_parte_programada": 13,
+  "ultima_parte_programada": 14,
   "partes": {
     "1": {
       "titulo": "Se va la luz",
@@ -434,8 +434,12 @@
         "B": "Presión directa y firme sobre la herida, sin soltar",
         "correcta": "B"
       },
-      "votos": null,
-      "rama_ganadora": null,
+      "votos": {
+        "A": 0,
+        "B": 2,
+        "detalle": "Instagram 2 B; YouTube 0; TikTok no contado"
+      },
+      "rama_ganadora": "B",
       "estado": "programada 27-nov 18:00 (YT jshtbbV4rhk privado→público 18:00; TikTok scheduled 18:00); IG lo publica la tarea 18:05 desde YouTube",
       "video_final": "https://assets.vidiq.com/compositions/4065b5e6-8066-45ac-a648-6f0f86e15b82/rx677zjw3z7gcsy4i8xanyhr.mp4",
       "duracion": 65.4,
@@ -453,6 +457,35 @@
       "nota": "tio() en draw.py admite mood pain/whisper, point y wounded (brazo vendado con sangre). Votos P12: 5 cr (YT) + 5 cr (IG).",
       "ig_permalink": "https://www.instagram.com/reel/DgQLk8Rh_cP/",
       "ig_media_id": "17893212558688467"
+    },
+    "14": {
+      "titulo": "La radio",
+      "publicacion": "2026-11-29T18:00:00+01:00",
+      "apertura": "B",
+      "voz_url": "https://assets.vidiq.com/voiceovers/4065b5e6-8066-45ac-a648-6f0f86e15b82/fde0984d-4ebd-4a3b-b812-95a7e084d453.mp3",
+      "voz_segundos": 71.0,
+      "decision": {
+        "A": "Es ansiedad, que respire en una bolsa",
+        "B": "Tratarlo como un posible infarto: reposo y pedir ayuda ya",
+        "correcta": "B"
+      },
+      "votos": null,
+      "rama_ganadora": null,
+      "estado": "programada 29-nov 18:00 (YT WNs6zG5W8WM privado→público 18:00; TikTok scheduled 18:00); IG lo publica la tarea 18:05 desde YouTube",
+      "video_final": "https://assets.vidiq.com/compositions/4065b5e6-8066-45ac-a648-6f0f86e15b82/v810vfdoeo37lnn1mtl0w0hp.mp4",
+      "duracion": 73.5,
+      "upload_id": "2d1cff15-11a1-4648-bb09-0b4bedc3c0ce",
+      "vidiq_borrador": {
+        "postId": "78d34384-e9bf-4332-839a-e32efd1c1b8d",
+        "revision": "21f93cf6-8cde249d",
+        "youtube_publicationId": "78c19c36-6c82-42ab-b9c3-f6f76cb29244",
+        "tiktok_publicationId": "3b2e49ae-09be-43d9-8be4-55cfccc1580d"
+      },
+      "vidiq_post_id": "78d34384-e9bf-4332-839a-e32efd1c1b8d",
+      "youtube_url": "https://www.youtube.com/watch?v=WNs6zG5W8WM",
+      "creditos": 43,
+      "caption_ig": "📺 72 horas sin luz · Parte 14: La radio\nPOV: la radio avisa de las furgonetas del polideportivo… y tu tía se agarra el pecho. «Es ansiedad», dicen.\n📂 ¿Te has perdido algo? Empieza por la Parte 01 en el perfil.\n¿Qué harías tú?\n\n🗳️ VOTA EN COMENTARIOS: A) Es ansiedad, que respire en una bolsa / B) Tratarlo como un posible infarto: reposo y pedir ayuda ya · Responde con A o B. La Parte 15, en dos días, según lo que gane.\n\nContenido generado con IA.\nFicción con fines educativos. No sustituye una consulta médica. Ante una urgencia, llama al 112.\n\n#72horassinluz #apagon #primerosauxilios #supervivencia #salud #diagnosticooculto",
+      "nota": "Guion escrito por la tarea desde el esqueleto (autorización fija). tia() en draw.py admite hold='pecho'. Votos P13: 5 cr (YT) + 5 cr (IG)."
     }
   },
   "recursos": {
@@ -470,7 +503,7 @@
   },
   "mochila": [
     "+ TU TÍO",
-    "+ GARRAFAS LLENAS",
+    "+ RADIO",
     "- SECRETO",
     "- CASI SIN COMIDA"
   ],
