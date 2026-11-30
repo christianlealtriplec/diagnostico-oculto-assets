@@ -519,7 +519,7 @@
     "crucero": {
       "guiones": "temporadas/crucero_guiones.md",
       "carpeta": "crucero",
-      "ultima_parte_programada": 7,
+      "ultima_parte_programada": 8,
       "listo": true,
       "nota": "Piloto validado el 13/11. La tarea produce cada parte solo si su guion está aprobado (sin «BORRADOR»).",
       "voz_id": "EXAVITQu4vr4xnSDxMaL",
@@ -672,6 +672,27 @@
           "estado": "programada 28-nov 18:00 (YT privado→público 18:00 + TikTok vidIQ); IG lo publica la tarea de las 18:05",
           "ig_permalink": "https://www.instagram.com/reel/DgSwTvyhPVF/",
           "ig_media_id": "18036600980857396"
+        },
+        "8": {
+          "titulo": "La capitana",
+          "publicacion": "2026-11-30T18:00:00+01:00",
+          "guion": "v2 hilo conductor (escrita 30/11, autorización fija)",
+          "video_final": "https://assets.vidiq.com/compositions/4065b5e6-8066-45ac-a648-6f0f86e15b82/lx29085najj1jx08fxmzvr17.mp4",
+          "duracion": 68.44,
+          "voz_url": "https://assets.vidiq.com/voiceovers/4065b5e6-8066-45ac-a648-6f0f86e15b82/c60ef6ef-e6ea-433f-93f2-d896594d33ce.mp3",
+          "voz_segundos": 65.96,
+          "upload_id": "2ff62749-6a83-480f-af94-4a5a04366cce",
+          "vidiq_post_id": "da0a8b92-82fa-4850-9203-af8fb9077370",
+          "vidiq_borrador": {
+            "revision": "5cd27025-fb22df4e",
+            "youtube_publicationId": "2d653002-835a-4d83-af00-35af3ac5ae1c",
+            "tiktok_publicationId": "956ac613-2691-4cc4-a2a2-c8fe6e838e4c"
+          },
+          "youtube_url": "https://www.youtube.com/watch?v=gC7elhVnPiU",
+          "caption_ig": "🚢 El crucero que regresó vacío · Parte 08: La capitana\nEn la tableta de la capitana seguía abierto un documento: «Protocolo Silencio». Siete minutos después de firmarse, el barco desapareció del mapa.\n📂 ¿Te has perdido algo? Empieza por la Parte 01 en el perfil.\n¿Qué crees que pasó? Te leo en comentarios.\n\n🕵️ ¿Por qué lo niega? Deja tu teoría en comentarios 👇 Parte 09, el miércoles a las 18:00.\n\nContenido generado con IA.\nFicción: barco, naviera y personajes inventados. Ficción con fines educativos. No sustituye una consulta médica. Ante una urgencia, llama al 112.\nImágenes de archivo: Pexels (Messiedo Xadinho, cottonbro studio, Mila Fedorova, SHVETS production, HÜSEYİN AVCI, Mikhail Nilov, utopia 36).\n\n#elcruceroqueregresovacio #misterio #crucero #expedientepersefone #historiasdemisterio #diagnosticooculto",
+          "imagenes_nuevas": [],
+          "creditos": 40,
+          "estado": "programada 30-nov 18:00 (YT privado→público 18:00 + TikTok vidIQ); IG lo publica la tarea de las 18:05"
         }
       },
       "barco_maestro": {
