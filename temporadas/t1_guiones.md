@@ -153,6 +153,17 @@ Mochila: + TU TÍO · + RADIO · - SECRETO · - CASI SIN COMIDA.
 Marcador: si en la 13 ganó A → sin cambio (el tío no está en el marcador).
 Correcta: B. Lección: dolor torácico → tratarlo como un infarto hasta que se demuestre lo contrario; reposo y pedir ayuda ya.
 
+## Parte 15 · Carmen vuelve — HORA 106 — APROBADO (autorización fija del responsable, 20/11/2026) — escrito por la tarea el 01/12 desde el esqueleto
+Apertura A (incorrecta en la 14): «Le das la bolsa. Respira dentro, pero el dolor no se va: aprieta más. Tiras la bolsa, la sientas quieta y Don Ramón pide ayuda por la radio. Veinte minutos después, una ambulancia de Protección Civil se lleva a tu tía. Y de esa misma ambulancia baja alguien: tu abuela.»
+Apertura B (correcta en la 14): «La sientas en el sofá, quieta. Nada de bolsa, nada de andar. Don Ramón pide ayuda por la radio. Veinte minutos después, una ambulancia de Protección Civil se lleva a tu tía. Y de esa misma ambulancia baja alguien: tu abuela.»
+Gancho: HUGO ARDE DE FIEBRE.|Y EMPIEZA A CONVULSIONAR.
+Historia: «Hora ciento seis. "Me han dado el alta. No hay camas". Le conectas la bombona y te agarra la mano: "En el hospital, un hombre me preguntó la dirección. Para un traslado, dijo". Tu tío se queda blanco. Hugo, pegado a ella, arde de fiebre. De repente, se pone rígido. Brazos y piernas dan sacudidas. Los ojos en blanco. Tu cuñado: "¡Que se muerde la lengua! ¡Métele una cuchara!". Decides tú. A: sujetarle fuerte y meterle algo en la boca. B: apartar todo, protegerle la cabeza, nada en la boca, mirar el reloj y, cuando pare, ponerle de lado. Comenta A o B.»
+ESCALADA (si en la 14 ganó A): «Y tu tía se fue sin color en la cara.»
+SUSPENSO: «Por la ventana, unos faros recorren la calle. Despacio. Como si buscaran un número.»
+Mochila: + ABUELA · + RADIO · - SECRETO · - CASI SIN COMIDA.
+Marcador: si en la 14 ganó A → sin cambio (la tía no está en el marcador).
+Correcta: B. Lección: convulsión febril → proteger la cabeza, nada en la boca, cronometrar y, al terminar, posición lateral.
+
 ## Esqueleto Partes 14–21 (aprobado por autorización fija del 20/11/2026)
 Lecciones: las del plan aprobado el 13/11 (sin añadir nada). La tarea escribe el guion completo de cada parte con este esqueleto, la norma del hilo conductor y la estructura de siempre (≤ 1.000 caracteres), lo añade aquí como «APROBADO (autorización fija)» y lo produce.
 HILO (no cambiar): unos desconocidos con furgonetas sin identificar se llevan de noche a mayores y dependientes del polideportivo prometiendo a las familias «una residencia con luz» a cambio de dinero. Es una estafa. El tío lo descubrió, se tiró de la furgoneta (13) y se esconde en casa. Se resuelve en la 19.
