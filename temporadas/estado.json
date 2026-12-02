@@ -560,7 +560,7 @@
     "crucero": {
       "guiones": "temporadas/crucero_guiones.md",
       "carpeta": "crucero",
-      "ultima_parte_programada": 8,
+      "ultima_parte_programada": 9,
       "listo": true,
       "nota": "Piloto validado el 13/11. La tarea produce cada parte solo si su guion está aprobado (sin «BORRADOR»).",
       "voz_id": "EXAVITQu4vr4xnSDxMaL",
@@ -736,6 +736,27 @@
           "estado": "programada 30-nov 18:00 (YT privado→público 18:00 + TikTok vidIQ); IG lo publica la tarea de las 18:05",
           "ig_permalink": "https://www.instagram.com/reel/DgX54wuRuon/",
           "ig_media_id": "18192720052414067"
+        },
+        "9": {
+          "titulo": "El spa Lethe",
+          "publicacion": "2026-12-02T18:00:00+01:00",
+          "guion": "v2 hilo conductor (escrita 02/12, autorización fija)",
+          "video_final": "https://assets.vidiq.com/compositions/4065b5e6-8066-45ac-a648-6f0f86e15b82/wb9y9zesdnmyytebfl7febnw.mp4",
+          "duracion": 75.67,
+          "voz_url": "https://assets.vidiq.com/voiceovers/4065b5e6-8066-45ac-a648-6f0f86e15b82/7f687cb0-18f2-4390-921e-e27c9e7228e9.mp3",
+          "voz_segundos": 73.17,
+          "upload_id": "d55fd64e-844a-426b-9ea7-f01f6548eeaa",
+          "vidiq_post_id": "b23ac149-a403-4026-986d-1134f5b14ed0",
+          "vidiq_borrador": {
+            "revision": "92a4af6c-fe3fd44e",
+            "youtube_publicationId": "43a84ccf-34fc-47b4-91de-106d3516d4cb",
+            "tiktok_publicationId": "3b51beb0-6bd6-4b75-869b-8516c3f9dc4b"
+          },
+          "youtube_url": "https://www.youtube.com/watch?v=jriS93Rp6M4",
+          "caption_ig": "🚢 El crucero que regresó vacío · Parte 09: El spa Lethe\nEn la cubierta nueve del Perséfone había un spa «solo con invitación» y 64 formularios firmados. En la página cuatro, la letra pequeña decía algo que ningún invitado sabía.\n📂 ¿Te has perdido algo? Empieza por la Parte 01 en el perfil.\n¿Qué crees que pasó? Te leo en comentarios.\n\n🕵️ ¿Qué había en el agua? Deja tu teoría en comentarios 👇 Parte 10, el viernes a las 18:00.\n\nContenido generado con IA.\nFicción: barco, naviera, laboratorio (Orfeo Biotech) y personajes inventados. Ficción con fines educativos. No sustituye una consulta médica. Ante una urgencia, llama al 112.\nImágenes de archivo: Pexels (Mikhail Nilov, utopia 36, Rafael Fernanz, Mai Nazzal, Leah Faller, cottonbro studio, Kampus Production, MART PRODUCTION, Pavel Danilyuk, Havvanur Akın).\n\n#elcruceroqueregresovacio #misterio #crucero #expedientepersefone #historiasdemisterio #diagnosticooculto",
+          "imagenes_nuevas": [],
+          "creditos": 56,
+          "estado": "programada 2-dic 18:00 (YT privado→público 18:00 + TikTok vidIQ); IG lo publica la tarea de las 18:05"
         }
       },
       "barco_maestro": {
