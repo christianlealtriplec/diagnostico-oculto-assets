@@ -178,7 +178,7 @@ HILO (no cambiar): unos desconocidos con furgonetas sin identificar se llevan de
 | 20 El cable | 136 | Vuelven las primeras luces en el barrio | Un cable caído; un vecino se queda pegado | A: tirar de él / B: cortar la corriente o apartarle con algo seco que no conduzca | Electrocución: no tocar a la víctima mientras haya corriente |
 | 21 Hora 140 | 140 | Vuelve la luz de verdad. Todos en casa, el tío incluido. Balance | Sin votación: cierre | — | Kit de emergencia para 72 h (repaso de lo aprendido) |
 
-## FINAL DE TEMPORADA (decisión del 2-dic-2026): el apagón termina en la Parte 17. Las filas 17–21 del esqueleto quedan ANULADAS.
+## FINAL DE TEMPORADA (decisión del 2-dic-2026, ajustada): el apagón termina en la Parte 19 (9-dic). Lecciones 17–19 del esqueleto (medicamentos, fractura); las filas 19 (Toxicología), 20 y 21 del esqueleto quedan ANULADAS.
 
 ## Parte 16 · La noche larga — HORA 112 — APROBADO (autorización fija; cierre de temporada 2-dic)
 Apertura A (incorrecta en la 15): «Le sujetas y tu cuñado le mete la cuchara. Se le parte un diente, y la convulsión no para antes. La apartáis, le protegéis la cabeza y miráis el reloj: dos minutos. Cuando para, de lado. Respira.»
@@ -191,13 +191,35 @@ Mochila: + TU TÍO · + RADIO · - FURGONETA EN EL PORTAL · - CASI SIN COMIDA.
 Marcador: si en la 15 ganó A → HUGO −1.
 Correcta: B. Lección: ictus → cara, brazo, habla; anotar la hora y buscar ayuda ya.
 
-## Parte 17 · Vuelve la luz (FINAL) — HORA 140 — APROBADO (autorización fija; cierre de temporada 2-dic)
-Se produce como el epílogo (Parte 07): SIN votación, sin historias de IG; CARD_UI con la lección de la 16 tras la apertura; plano final: tarjeta «FIN DE LA TEMPORADA» (en vez de DECISION_UI) con «¿Quieres una segunda temporada? Dínoslo en comentarios».
+## Parte 17 · La farmacia — HORA 118 — APROBADO (autorización fija; cierre de temporada 2-dic)
 Apertura A (incorrecta en la 16): «Esperáis. A medianoche, tu abuela ya no puede hablar. Don Ramón pide una ambulancia por la radio. Con un ictus, cada minuto cuenta: apuntar la hora y pedir ayuda ya.»
 Apertura B (correcta en la 16): «Apuntas la hora: once y diez. Don Ramón pide una ambulancia: "Posible ictus, empezó a las once y diez". Esa hora ayuda al hospital a decidir el tratamiento.»
+Gancho: LA FARMACIA, CERRADA.|LA VECINA OFRECE SUS PASTILLAS.
+Historia: «Las luces azules doblan la esquina. Los dos hombres se meten en la furgoneta y arrancan. Se llevan a tu abuela al hospital. Hora ciento dieciocho. Amanece. A tu tío le arde el brazo: la herida está roja e hinchada. La farmacia, cerrada. La vecina del bajo baja la voz: "A mi vecino se lo llevó la furgoneta de la residencia. Nos cobraron quinientos euros". Y te ofrece una caja: "Son mis antibióticos. Me sobraron. Que se tome estos". Tu cuñado: "Mejor eso que nada". Decides tú. A: aceptar sus pastillas. B: ir al punto sanitario a que le vean. Comenta A o B.»
+ESCALADA (si en la 16 ganó A): «Y tu abuela se fue sin poder decir ni una palabra.»
+SUSPENSO: «Antes de cerrar la puerta, la vecina susurra: "Esta noche vuelven. A por el del cuarto". Don Ramón.»
+Mochila: + TU TÍO · + RADIO · - BRAZO INFECTADO · - CASI SIN COMIDA.
+Marcador: si en la 16 ganó A → CARMEN −1.
+Correcta: B. Lección: no compartir medicamentos con receta: que vea la herida un sanitario (punto sanitario).
+
+## Parte 18 · La escalera — HORA 124 — APROBADO (autorización fija; cierre de temporada 2-dic)
+Apertura A (incorrecta en la 17): «Se toma dos pastillas. Por la tarde, ronchas por todo el cuerpo: alergia a un antibiótico que no era para él. En el punto sanitario le cambian el tratamiento. Las pastillas con receta son de quien las recibe.»
+Apertura B (correcta en la 17): «En el punto sanitario le limpian la herida, le ponen la vacuna del tétanos y le dan su propio tratamiento. Las pastillas con receta son de quien las recibe.»
+Gancho: SE CAE DE LA ESCALERA.|Y EL BRAZO TIENE UNA CURVA.
+Historia: «Allí, tu tío se lo cuenta todo a un guardia civil. Furgoneta, lista, residencia. El guardia apunta: "Esta noche les esperamos". Hora ciento veinticuatro. Don Ramón acepta hacer de cebo. Hay que tapar su ventana, que desde la calle no se vea a nadie más dentro. Tu cuñado sube a la escalera de mano con un cartón. Un escalón cruje. Cae de lado sobre el brazo. Grita. El antebrazo tiene una curva que no debería tener. Tu tía: "¡Tira de él, que se coloca solo!". Decides tú. A: tirar del brazo para enderezarlo. B: inmovilizarlo tal como está, con un cartón y un pañuelo. Comenta A o B.»
+ESCALADA (si en la 17 ganó A): «Y a tu tío le sigue picando todo el cuerpo.»
+SUSPENSO: «Medianoche. Un motor se para abajo. Pasos en la escalera. Llaman al cuarto.»
+Mochila: + GUARDIA CIVIL · + RADIO · - BRAZO ROTO · - CASI SIN COMIDA.
+Marcador: si en la 17 ganó A → sin cambio (el tío no está en el marcador).
+Correcta: B. Lección: posible fractura → inmovilizar tal como está, sin recolocar.
+
+## Parte 19 · Vuelve la luz (FINAL) — HORA 140 — APROBADO (autorización fija; cierre de temporada 2-dic)
+Se produce como el epílogo (Parte 07): SIN votación; CARD_UI con la lección de la 18 tras la apertura; plano final: tarjeta «FIN DE LA TEMPORADA» (en vez de DECISION_UI) con «¿Quieres una segunda temporada? Dínoslo en comentarios». Texto: sin votación; «FIN DE LA TEMPORADA. ¿Quieres una segunda? Dínoslo en comentarios.»
+Apertura A (incorrecta en la 18): «Tiras del brazo. El brazo se hincha más. Lo inmovilizáis como está, con cartón y un pañuelo. Una posible fractura no se endereza: se inmoviliza.»
+Apertura B (correcta en la 18): «Cartón por debajo, un pañuelo al cuello y el brazo quieto, tal como está. El dolor baja. Una posible fractura no se endereza: se inmoviliza.»
 Gancho: HORA 140.|VUELVE LA LUZ.
-Historia: «Los dos hombres llaman al timbre: "Venimos a por la señora del tercero. Traslado a la residencia". Tu tío baja la escalera, vendado: "La residencia no existe". Y dos coches de la Guardia Civil cierran la calle. Don Ramón no solo pidió la ambulancia. Los cogen en la esquina. En la furgoneta, una lista de nombres y sobres con dinero de familias del barrio. La residencia con luz era una estafa. La ambulancia se lleva a tu abuela. Hora ciento cuarenta. La nevera arranca. Las farolas se encienden una a una. Ha vuelto la luz. De verdad. Repasa: golpe en la cabeza, vigilar; agua dudosa, hervirla; frío, nada de alcohol; hipoglucemia, azúcar; atragantamiento, golpes; sangre, presión; dolor en el pecho, ayuda ya; convulsión, nada en la boca; ictus, la hora.»
+Historia: «Don Ramón abre la puerta del cuarto. "Venimos de la residencia, señor". Detrás de ellos, en la escalera, se encienden tres linternas: Guardia Civil. Los cogen en el rellano. En la furgoneta, una lista de nombres y sobres con dinero de familias del barrio. La residencia con luz nunca existió. Por la mañana, tu abuela vuelve del hospital. Despacio, pero habla. Hora ciento cuarenta. La nevera arranca. Las farolas se encienden una a una. Ha vuelto la luz. De verdad. Repasa: golpe en la cabeza, vigilar; agua dudosa, hervirla; frío, nada de alcohol; hipoglucemia, azúcar; atragantamiento, golpes; sangre, presión; pecho, ayuda ya; convulsión, nada en la boca; ictus, la hora; pastillas, solo las tuyas; fractura, inmovilizar.»
+ESCALADA (si en la 18 ganó A): «Y tu cuñado sigue pálido de dolor.»
 SUSPENSO (puerta abierta): «Pero en la lista había otro nombre, tachado. Y nadie sabe dónde está.»
-Mochila: + LUZ · + TU TÍO · + RADIO.
-Marcador: si en la 16 ganó A → CARMEN −1 (nadie muere).
-Texto (descripción): sin votación; «FIN DE LA TEMPORADA. ¿Quieres una segunda? Dínoslo en comentarios.»
+Mochila: + LUZ · + TU TÍO · + ABUELA · + RADIO.
+Marcador: si en la 18 ganó A → sin cambio (nadie muere).

@@ -142,14 +142,33 @@
    "fecha": "2026-12-05",
    "serie": "apagon",
    "parte": 17,
-   "titulo": "Vuelve la luz (final)"
+   "titulo": "La farmacia"
   },
   {
    "fecha": "2026-12-06",
    "serie": "crucero",
    "parte": 11,
-   "titulo": "Isla Garza (final)",
+   "titulo": "Isla Garza",
    "fotos_ia": 0
+  },
+  {
+   "fecha": "2026-12-07",
+   "serie": "apagon",
+   "parte": 18,
+   "titulo": "La escalera"
+  },
+  {
+   "fecha": "2026-12-08",
+   "serie": "crucero",
+   "parte": 12,
+   "titulo": "Todavía estoy aquí (final)",
+   "fotos_ia": 0
+  },
+  {
+   "fecha": "2026-12-09",
+   "serie": "apagon",
+   "parte": 19,
+   "titulo": "Vuelve la luz (final)"
   }
  ]
 }
