@@ -251,7 +251,7 @@ Desglose (frase → imagen · capa):
 Recursos: 0 imágenes IA · ~11 búsquedas de archivo · voz Sarah · música de la serie.
 Coste estimado: ~53 créditos.
 
-## Parte 10 · Diagnóstico (aprobada por el responsable el 20/11)
+## Parte 10 · Diagnóstico — SUSTITUIDA por el final adelantado (2-dic) — NO USAR
 Continuidad: 19-oct noche → 20-oct mañana, Instituto de Medicina Legal de Las Palmas. Se revela el diagnóstico oculto: intoxicación masiva por ORF-11 a través del agua potable. Lucía no bebió del grifo (se cuenta en la 13): por eso «casi todo el barco».
 Contenido sanitario NUEVO (requiere tu revisión): cuando mucha gente enferma a la vez en un lugar cerrado, se busca lo que todos compartieron (agua, comida, aire). Sin síntomas ni dosis del compuesto inventado.
 Portada: PARTE 10 · «FUE EL *AGUA*»
@@ -278,7 +278,7 @@ Desglose (frase → imagen · capa):
 Recursos: 0 imágenes IA · ~11 búsquedas de archivo · voz Sarah · música de la serie.
 Coste estimado: ~53 créditos.
 
-## Parte 11 · El faro (aprobada por el responsable el 20/11)
+## Parte 11 · El faro — SUSTITUIDA por el final adelantado (2-dic) — NO USAR
 Continuidad: 20-oct, mañana, Instituto forense → sede de Bellini. Se cierra lo de Rey (falso culpable: fue asesor de seguridad de la naviera; se llevó la muestra para analizarla fuera) y desde aquí ayuda. Primera aparición de Sanz (por sus fotos). Sin contenido médico nuevo.
 Portada: PARTE 11 · «UNA PISTA EN *CADA* FOTO»
 Guion: «Sanz nos dejó una pista en cada foto. Pero antes, Rey. Lo esperé en mi despacho. Dejó la muestra sobre la mesa, intacta. "Fui asesor de seguridad de Naviera Aurelia. Seis años. Por eso conocía el barco. Y sé que su laboratorio la habría perdido." La había llevado a analizar fuera. Confirmado: ORF-11. Desde ese día, trabajamos juntos. Bellini nos esperaba con algo. Entre las pocas fotos reales de Memoria había veintitrés de la misma cuenta: la del médico del barco, el doctor Abel Sanz. Uno de los desaparecidos. En todas, al fondo, la misma silueta: un faro blanco, con una franja roja. En la última, el faro de cerca y una mano que lo señala. Rey lo reconoció. Isla Garza. Una isla privada. Su dueña: Orfeo Biotech. Pedimos la imagen de satélite del trece de octubre. En su puerto, amarrados, catorce botes salvavidas naranjas. Los del Perséfone. ¿Qué hay en Isla Garza?»
@@ -304,7 +304,7 @@ Desglose (frase → imagen · capa):
 Recursos: 1 imagen IA nueva (faro_garza: faro blanco con una franja roja en un islote rocoso del Atlántico, mar gris, una mano en primer plano señalándolo, estilo foto de móvil, 9:16) · ~12 búsquedas de archivo · voz Sarah · música de la serie.
 Coste estimado: ~76 créditos.
 
-## Parte 12 · Isla Garza (aprobada por el responsable el 20/11)
+## Parte 12 · Isla Garza — SUSTITUIDA por el final adelantado (2-dic) — NO USAR
 Continuidad: 21-oct, amanecer, Isla Garza. Se encuentra a los pasajeros vivos. Noa no reconoce a Elena. El recuento (589) se hace en la 13: aquí «590» es lo que pone la lista de Orfeo.
 Contenido médico: solo el del plan (casi nadie recuerda nada). Sin síntomas ni tratamientos concretos.
 Portada: PARTE 12 · «*VIVOS*. EN SILENCIO»
@@ -330,7 +330,7 @@ Desglose (frase → imagen · capa):
 Recursos: 0 imágenes IA · ~12 búsquedas de archivo · voz Sarah · música de la serie.
 Coste estimado: ~54 créditos.
 
-## Parte 13 · Los que no bebieron (aprobada por el responsable el 20/11)
+## Parte 13 · Los que no bebieron — SUSTITUIDA por el final adelantado (2-dic) — NO USAR
 Continuidad: 21-oct, mañana, una sala de Isla Garza. Testimonio de Lucía de los 11 días. Cierra el hombre al agua (5) y el espejo (7). Recuento: 589.
 Contenido médico: solo el del plan (confusión, lagunas y agitación, sin detalles; Lucía recuerda porque solo bebió agua embotellada). Sin tratamientos concretos.
 Portada: PARTE 13 · «ELLA LO *RECUERDA* TODO»
@@ -357,7 +357,7 @@ Desglose (frase → imagen · capa):
 Recursos: 1 imagen IA nueva (lucia_testimonio: Lucía, la misma de la ficha, sentada en una sala blanca y sencilla, luz de mañana, mirada a cámara serena, sudadera roja, auriculares al cuello, 9:16; referencia: imagen de Lucía) · ~9 búsquedas de archivo · voz Sarah · música de la serie.
 Coste estimado: ~73 créditos.
 
-## Parte 14 · Todavía estoy aquí (aprobada por el responsable el 20/11)
+## Parte 14 · Todavía estoy aquí — SUSTITUIDA por el final adelantado (2-dic) — NO USAR
 Continuidad: 21-oct tarde → 22-oct, el Perséfone amarrado en Las Palmas. Se cierran: la foto de Elena en el muelle (06–07), los golpes (04–05), la página arrancada (05). Sanz aparece vivo. Lago, detenido. Final abierto del plan: Memoria publica desde la cuenta de Lago.
 Contenido médico: solo el del plan (la deshidratación de Sanz al final): «deshidratado, pero vivo» y un suero; sin cifras ni pautas.
 Portada: PARTE 14 · «TODAVÍA ESTOY *AQUÍ*»
@@ -408,6 +408,19 @@ Guion: «Lo que sabemos: la empresa de Andrés Ferrer, el padre de Lucía, insta
 ## Parte 09 · El spa Lethe — v2 «hilo conductor» — APROBADO (autorización fija, 02/12) — USAR ESTA
 Cambio: la v1 abría con frases adelantadas («Sesenta y cuatro invitados. Sesenta y cuatro consentimientos. Ninguno sabía qué firmaba.»). Empieza con «Lo que sabemos» y resuelve el suspenso de la 08 (¿por qué lo niega?: Elena va a buscar ese programa), en orden. Mismos hechos, mismo final, mismo desglose de imágenes (sin chips de fecha/hora/lugar).
 Guion: «Lo que sabemos: Víctor Lago negó en televisión un programa médico por el que nadie le había preguntado. A la mañana siguiente volví al barco a buscar ese programa que no existía. Cubierta nueve. Una puerta de cristal: Spa Lethe. Programa de bienestar. Solo con invitación. En un archivador, sesenta y cuatro formularios firmados. Sesenta y cuatro invitados. Ninguno sabía qué firmaba. La primera página hablaba de masajes y descanso. La letra pequeña, en la página cuatro, decía otra cosa: "participación en estudio", "Orfeo Biotech", "compuesto ORF-11". Ni qué era. Ni para qué. Ni qué riesgos tenía. Ni cómo dejarlo. Un consentimiento de verdad te explica para qué es el estudio, qué riesgos tiene y que puedes retirarte cuando quieras. Antes de firmar. Este lo escondía todo. El programa de bienestar era un ensayo médico. Encubierto. Esa tarde llegaron los análisis de las muestras de agua que tomé en los tanques el primer día. Agua normal. Y un compuesto que el laboratorio no supo identificar. ¿Qué había en el agua?»
+
+## FINAL ADELANTADO (decisión del 2-dic-2026): el crucero termina en la Parte 11. Las Partes 10–14 anteriores quedan SUSTITUIDAS — NO USAR; sus hechos se condensan en estas dos.
+
+## Parte 10 · Diagnóstico — v3 FINAL ADELANTADO — APROBADA (autorización fija) — USAR ESTA
+Continuidad: arranca justo tras la 09 («¿Qué había en el agua?»). Cierra lo de Rey (era asesor de seguridad de la naviera). Imágenes: reutilizar todo; sin imágenes IA nuevas (el faro con vídeo de archivo).
+Guion: «Lo que sabemos: el spa escondía un ensayo médico, y en el agua del barco había un compuesto desconocido. El laboratorio tardó una noche en ponerle nombre: ORF-11. En los planos, el dosificador del spa compartía tubería con el agua potable. Una válvula, abierta. El compuesto llegó a cada grifo. Casi todo el barco bebió lo mismo, la misma noche. Cuando mucha gente enferma a la vez en un lugar cerrado, se busca lo que todos compartieron. Aquí fue el agua. Ese era el diagnóstico oculto: no fue una desaparición. Fue una intoxicación masiva. Esa mañana, Rey por fin habló: "Fui asesor de seguridad de la naviera. Por eso conocía el barco". Bellini nos enseñó las únicas fotos reales que quedaban: las del médico del barco, el doctor Abel Sanz. En todas, al fondo, un faro blanco con una franja roja. Isla Garza. Propiedad de Orfeo Biotech. En su puerto, en la imagen de satélite: catorce botes salvavidas naranjas. Los del Perséfone. ¿Qué hay en Isla Garza?»
+Cierre en pantalla: «¿QUÉ HAY EN *ISLA GARZA*?» · «FINAL EL DOMINGO»
+
+## Parte 11 · Isla Garza (FINAL) — APROBADA (autorización fija) — USAR ESTA
+Continuidad: arranca justo tras la 10. Cierra: pasajeros vivos, Noa no la recuerda, Lucía y el espejo, los golpes y la foto del muelle (Sanz), Lago detenido. Puerta abierta: Memoria publica desde la cuenta de Lago. Imágenes: reutilizar (Noa, barco maestro, popa en la niebla) + vídeo de archivo; sin imágenes IA nuevas.
+Guion: «Lo que sabemos: fue el agua, y los botes del Perséfone están en Isla Garza. Llegamos al amanecer, en dos helicópteros. Junto al faro, un pabellón. Camas en filas. Vivos. Desde un ordenador con antena seguían publicándose sus historias. Busqué a Noa cama por cama. Estaba junto a la ventana. La llamé. Me miró un segundo largo: "¿Quién eres?". El ORF-11 borra recuerdos. Solo una persona lo recordaba todo: Lucía, dieciséis años. Solo bebía agua embotellada. Ella escribió en el espejo. Contamos a todos: quinientas ochenta y nueve. Faltaba el doctor Sanz. Volvimos al barco, a la cubierta tres, donde oímos los golpes. Detrás de un panel, deshidratado pero vivo, estaba él. Con las pruebas: las muestras, el registro del spa y la página arrancada del diario. La foto mía en el muelle la hizo él, para que lo encontráramos. Víctor Lago fue detenido. Noa todavía no me recuerda. Pero ya me deja sentarme a su lado. Esa noche, Memoria publicó una historia más. Desde la cuenta de Lago.»
+Cierre en pantalla: «EXPEDIENTE *CERRADO*… ¿O NO?» · «FIN DE LA TEMPORADA»
+Texto: sin anunciar otra parte; «Fin de la temporada. ¿Quieres una segunda? Dínoslo en comentarios.»
 
 ## Resumen de imágenes IA nuevas (Partes 03–14)
 03 foto_imposible · 07 lucia (ficha) · 11 faro_garza · 13 lucia_testimonio · 14 sanz_escondite. Coincide con el calendario (5 fotos). Rey, Rosa, Bellini, Arteaga, Ferrer, Lago y Sanz (hasta la 14) van con ficha de silueta para no gastar créditos; si quieres foto fija de alguno, son +22 créditos cada una.

@@ -2,6 +2,9 @@
 
 Canal de historias interactivas de supervivencia con educación sanitaria. El responsable (sanitario) supervisa de forma puntual; Claude produce y publica **una parte al día a las 18:00 (Europe/Madrid)** en YouTube Shorts, Instagram Reels y TikTok, **alternando dos series independientes** según `temporadas/calendario.json`: «72 horas sin luz» (apagón, ilustrada, votación A/B) y «El crucero que regresó vacío» (expediente realista, sin votación). Con el apagón van 3 historias de Instagram (10:00 resultado · 17:47 estreno · 18:03 votación). Plan aprobado el 13/11/2026: documento «Diagnóstico Oculto · Plan de la nueva fase». Las dos historias NO se cruzan nunca.
 
+## ⚠ FIN DE TEMPORADA (decisión del 2-dic-2026)
+Ambas series terminan: apagón Parte 16 (3-dic) y Parte 17 FINAL (5-dic); crucero Parte 10 (4-dic) y Parte 11 FINAL (6-dic). Guiones listos en los archivos de guiones (finales cerrados con una puerta abierta). Los finales llevan «FIN DE LA TEMPORADA» y no anuncian otra parte. Desde el 7-dic NO se produce nada: si no hay entrada en el calendario, termina SIN aviso. No se amplía el calendario ni se hace el análisis de nicho (pausado): el responsable replantea el canal con otras plataformas gratuitas. La tarea «pausar tareas tras los finales» (6-dic 20:47) pausa las tareas diarias.
+
 ## Reglas que no se rompen
 0. **Autorización fija (20-nov-2026):** el responsable aprueba de antemano TODOS los guiones que Claude escriba y todos los vídeos que publique. No hace falta pedir OK. Él revisa los vídeos ya publicados y avisa si algo no le gusta; entonces se corrige en las partes siguientes. El contenido médico sigue limitado a las lecciones aprobadas en el plan (13/11) y en los guiones.
 1. **Contenido médico:** usar SOLO los guiones aprobados de `temporadas/`. No inventar ni cambiar consejos médicos. Si una temporada no tiene guiones aprobados, NO producir: avisar al responsable.

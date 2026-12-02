@@ -142,59 +142,14 @@
    "fecha": "2026-12-05",
    "serie": "apagon",
    "parte": 17,
-   "titulo": "La farmacia"
+   "titulo": "Vuelve la luz (final)"
   },
   {
    "fecha": "2026-12-06",
    "serie": "crucero",
    "parte": 11,
-   "titulo": "El faro",
-   "fotos_ia": 1
-  },
-  {
-   "fecha": "2026-12-07",
-   "serie": "apagon",
-   "parte": 18,
-   "titulo": "La escalera"
-  },
-  {
-   "fecha": "2026-12-08",
-   "serie": "crucero",
-   "parte": 12,
-   "titulo": "Isla Garza",
+   "titulo": "Isla Garza (final)",
    "fotos_ia": 0
-  },
-  {
-   "fecha": "2026-12-09",
-   "serie": "apagon",
-   "parte": 19,
-   "titulo": "La noche del polideportivo"
-  },
-  {
-   "fecha": "2026-12-10",
-   "serie": "crucero",
-   "parte": 13,
-   "titulo": "Los que no bebieron",
-   "fotos_ia": 1
-  },
-  {
-   "fecha": "2026-12-11",
-   "serie": "apagon",
-   "parte": 20,
-   "titulo": "El cable"
-  },
-  {
-   "fecha": "2026-12-12",
-   "serie": "crucero",
-   "parte": 14,
-   "titulo": "Todavía estoy aquí",
-   "fotos_ia": 1
-  },
-  {
-   "fecha": "2026-12-13",
-   "serie": "apagon",
-   "parte": 21,
-   "titulo": "Hora 140"
   }
  ]
 }

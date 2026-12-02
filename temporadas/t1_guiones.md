@@ -177,3 +177,27 @@ HILO (no cambiar): unos desconocidos con furgonetas sin identificar se llevan de
 | 19 La noche del polideportivo | 130 | El tío, Don Ramón y la Policía: la «residencia» no existe; detienen a los de la furgoneta y liberan a los mayores | Mientras, Hugo se traga pastillas de Carmen | A: provocar el vómito / B: llamar a Toxicología | Intoxicación en niños: no provocar el vómito; Servicio de Información Toxicológica 91 562 04 20 |
 | 20 El cable | 136 | Vuelven las primeras luces en el barrio | Un cable caído; un vecino se queda pegado | A: tirar de él / B: cortar la corriente o apartarle con algo seco que no conduzca | Electrocución: no tocar a la víctima mientras haya corriente |
 | 21 Hora 140 | 140 | Vuelve la luz de verdad. Todos en casa, el tío incluido. Balance | Sin votación: cierre | — | Kit de emergencia para 72 h (repaso de lo aprendido) |
+
+## FINAL DE TEMPORADA (decisión del 2-dic-2026): el apagón termina en la Parte 17. Las filas 17–21 del esqueleto quedan ANULADAS.
+
+## Parte 16 · La noche larga — HORA 112 — APROBADO (autorización fija; cierre de temporada 2-dic)
+Apertura A (incorrecta en la 15): «Le sujetas y tu cuñado le mete la cuchara. Se le parte un diente, y la convulsión no para antes. La apartáis, le protegéis la cabeza y miráis el reloj: dos minutos. Cuando para, de lado. Respira.»
+Apertura B (correcta en la 15): «Apartas la mesa, le pones un cojín bajo la cabeza y nada en la boca. Miras el reloj: dos minutos. Cuando para, le pones de lado. Respira. Se duerme agotado.»
+Gancho: UNA FURGONETA EN EL PORTAL.|Y LA ABUELA NO PUEDE HABLAR.
+Historia: «Los faros se paran justo delante del portal. Una furgoneta blanca, sin rótulos. Apaga el motor. Nadie baja. Tu tío sopla la vela: "Son ellos". Don Ramón, en voz baja, llama a la Guardia Civil por la radio. Hora ciento doce. Tu abuela intenta decir algo y no le sale. Arrastra las palabras. La boca se le tuerce hacia un lado. Le pides que levante los brazos: uno se le cae. Tu cuñado: "Está cansada del hospital. Que duerma y mañana vemos". Pero eso no es cansancio. Decides tú. A: esperar a mañana. B: apuntar la hora y buscar ayuda ya. Comenta A o B.»
+ESCALADA (si en la 15 ganó A): «Y a Hugo le sangra la boca.»
+SUSPENSO: «Entonces se abren las puertas de la furgoneta. Dos hombres miran hacia vuestra ventana. Uno lleva una lista.»
+Mochila: + TU TÍO · + RADIO · - FURGONETA EN EL PORTAL · - CASI SIN COMIDA.
+Marcador: si en la 15 ganó A → HUGO −1.
+Correcta: B. Lección: ictus → cara, brazo, habla; anotar la hora y buscar ayuda ya.
+
+## Parte 17 · Vuelve la luz (FINAL) — HORA 140 — APROBADO (autorización fija; cierre de temporada 2-dic)
+Se produce como el epílogo (Parte 07): SIN votación, sin historias de IG; CARD_UI con la lección de la 16 tras la apertura; plano final: tarjeta «FIN DE LA TEMPORADA» (en vez de DECISION_UI) con «¿Quieres una segunda temporada? Dínoslo en comentarios».
+Apertura A (incorrecta en la 16): «Esperáis. A medianoche, tu abuela ya no puede hablar. Don Ramón pide una ambulancia por la radio. Con un ictus, cada minuto cuenta: apuntar la hora y pedir ayuda ya.»
+Apertura B (correcta en la 16): «Apuntas la hora: once y diez. Don Ramón pide una ambulancia: "Posible ictus, empezó a las once y diez". Esa hora ayuda al hospital a decidir el tratamiento.»
+Gancho: HORA 140.|VUELVE LA LUZ.
+Historia: «Los dos hombres llaman al timbre: "Venimos a por la señora del tercero. Traslado a la residencia". Tu tío baja la escalera, vendado: "La residencia no existe". Y dos coches de la Guardia Civil cierran la calle. Don Ramón no solo pidió la ambulancia. Los cogen en la esquina. En la furgoneta, una lista de nombres y sobres con dinero de familias del barrio. La residencia con luz era una estafa. La ambulancia se lleva a tu abuela. Hora ciento cuarenta. La nevera arranca. Las farolas se encienden una a una. Ha vuelto la luz. De verdad. Repasa: golpe en la cabeza, vigilar; agua dudosa, hervirla; frío, nada de alcohol; hipoglucemia, azúcar; atragantamiento, golpes; sangre, presión; dolor en el pecho, ayuda ya; convulsión, nada en la boca; ictus, la hora.»
+SUSPENSO (puerta abierta): «Pero en la lista había otro nombre, tachado. Y nadie sabe dónde está.»
+Mochila: + LUZ · + TU TÍO · + RADIO.
+Marcador: si en la 16 ganó A → CARMEN −1 (nadie muere).
+Texto (descripción): sin votación; «FIN DE LA TEMPORADA. ¿Quieres una segunda? Dínoslo en comentarios.»
