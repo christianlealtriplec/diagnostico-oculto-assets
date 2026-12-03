@@ -180,7 +180,7 @@ HILO (no cambiar): unos desconocidos con furgonetas sin identificar se llevan de
 
 ## FINAL DE TEMPORADA (decisión del 2-dic-2026, ajustada): el apagón termina en la Parte 19 (9-dic). Lecciones 17–19 del esqueleto (medicamentos, fractura); las filas 19 (Toxicología), 20 y 21 del esqueleto quedan ANULADAS.
 
-## Parte 16 · La noche larga — HORA 112 — APROBADO (autorización fija; cierre de temporada 2-dic)
+## Parte 16 · La noche larga — HORA 112 — APROBADO (autorización fija; cierre de temporada 2-dic) — PRODUCIDA (rama B, 3-dic)
 Apertura A (incorrecta en la 15): «Le sujetas y tu cuñado le mete la cuchara. Se le parte un diente, y la convulsión no para antes. La apartáis, le protegéis la cabeza y miráis el reloj: dos minutos. Cuando para, de lado. Respira.»
 Apertura B (correcta en la 15): «Apartas la mesa, le pones un cojín bajo la cabeza y nada en la boca. Miras el reloj: dos minutos. Cuando para, le pones de lado. Respira. Se duerme agotado.»
 Gancho: UNA FURGONETA EN EL PORTAL.|Y LA ABUELA NO PUEDE HABLAR.
