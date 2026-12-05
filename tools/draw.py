@@ -502,3 +502,39 @@ def senora_cola(cx=540, cy=900, s=1.0, mood="shout", bottle=True):
                   '<rect x="815" y="790" width="80" height="50" fill="#1f6fbf" opacity="0.8"/>'
                   '<ellipse cx="850" cy="925" rx="44" ry="34" fill="url(#skin)"/>')
     return _woman(cx, cy, s, "#b8862b", back, front, mood, extra)
+
+
+def vecina(cx=540, cy=900, s=1.0, mood="worry", hold=None):
+    """Vecina del bajo (Parte 17): 72 años, pelo gris corto y cardado, bata acolchada azul cielo con
+    flores blancas, collar de perlas pequeño. mood: "worry" (voz baja) | "shout" | "ok".
+    hold: None | "caja" (caja de antibióticos en la mano) | "sobre" (sobre con billetes) | "dedo" (dedo en los labios)."""
+    back = "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#9a9ca3"/>' for x, y, r in
+                   [(430, 790, 44), (460, 735, 48), (520, 705, 50), (580, 705, 50), (630, 740, 46), (655, 800, 42)])
+    front = ('<path d="M 438 840 C 445 760, 495 742, 540 748 C 590 742, 640 760, 645 840 C 615 800, 580 790, 540 796 C 500 790, 462 800, 438 840 Z" fill="#b4b6bc"/>'
+             + "".join(f'<circle cx="{x}" cy="{y}" r="12" fill="#c8cad0"/>' for x, y in ((470, 770), (520, 752), (575, 754), (620, 776))))
+    body = "#5f8fc4"
+    extra = ("".join(f'<g transform="translate({x} {y})"><circle r="12" fill="#f4f4f6"/>'
+                     '<circle cx="0" cy="-14" r="8" fill="#f4f4f6"/><circle cx="0" cy="14" r="8" fill="#f4f4f6"/>'
+                     '<circle cx="-14" cy="0" r="8" fill="#f4f4f6"/><circle cx="14" cy="0" r="8" fill="#f4f4f6"/>'
+                     '<circle r="6" fill="#e1b000"/></g>' for x, y in ((430, 1220), (620, 1180), (500, 1360), (660, 1420), (420, 1480)))
+             + '<path d="M 480 1080 C 500 1150, 580 1150, 600 1080" stroke="#4a77a8" stroke-width="22" fill="none"/>'
+             + "".join(f'<circle cx="{540 + 52*__import__("math").cos(a/10)}" cy="{1080 + 40*__import__("math").sin(a/10)}" r="7" fill="#f6f1e6"/>'
+                       for a in range(2, 30, 3)))
+    if hold == "caja":
+        extra += ('<path d="M 690 1150 C 780 1120, 830 1070, 860 1010" stroke="#5f8fc4" stroke-width="70" fill="none" stroke-linecap="round"/>'
+                  '<g transform="rotate(-10 880 930)"><rect x="790" y="860" width="200" height="130" rx="6" fill="#f4f6f8" stroke="#c7ccd3" stroke-width="5"/>'
+                  '<rect x="790" y="860" width="200" height="34" fill="#2f8f5b"/>'
+                  '<rect x="810" y="912" width="120" height="14" fill="#9aa3ad"/><rect x="810" y="940" width="80" height="12" fill="#c7ccd3"/>'
+                  '<rect x="940" y="915" width="36" height="50" rx="4" fill="#e10600" opacity="0.85"/></g>'
+                  '<ellipse cx="860" cy="1000" rx="44" ry="34" fill="url(#skin)"/>')
+    elif hold == "sobre":
+        extra += ('<path d="M 390 1150 C 360 1230, 400 1290, 470 1290" stroke="#5f8fc4" stroke-width="66" fill="none" stroke-linecap="round"/>'
+                  '<rect x="430" y="1210" width="220" height="140" rx="6" fill="#e8dcc0" transform="rotate(-8 540 1280)"/>'
+                  '<path d="M 432 1212 L 540 1290 L 648 1196" stroke="#bfae88" stroke-width="5" fill="none" transform="rotate(-8 540 1280)"/>'
+                  + "".join(f'<rect x="{460+k*28}" y="{1180-k*6}" width="120" height="60" rx="4" fill="#9cc49a" stroke="#5e8a5c" stroke-width="3" transform="rotate({-20+k*8} 520 1200)"/>' for k in range(3)) +
+                  '<ellipse cx="470" cy="1290" rx="36" ry="28" fill="url(#skin)"/>')
+    elif hold == "dedo":
+        extra += ('<path d="M 690 1160 C 700 1060, 640 1000, 590 985" stroke="#5f8fc4" stroke-width="66" fill="none" stroke-linecap="round"/>'
+                  '<ellipse cx="578" cy="985" rx="30" ry="26" fill="url(#skin)"/>'
+                  '<rect x="532" y="920" width="18" height="70" rx="9" fill="url(#skin)" stroke="#b98a66" stroke-width="3"/>')
+    return _woman(cx, cy, s, body, back, front, mood, extra)
