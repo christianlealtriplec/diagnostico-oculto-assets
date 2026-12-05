@@ -191,7 +191,7 @@ Mochila: + TU TÍO · + RADIO · - FURGONETA EN EL PORTAL · - CASI SIN COMIDA.
 Marcador: si en la 15 ganó A → HUGO −1.
 Correcta: B. Lección: ictus → cara, brazo, habla; anotar la hora y buscar ayuda ya.
 
-## Parte 17 · La farmacia — HORA 118 — APROBADO (autorización fija; cierre de temporada 2-dic)
+## Parte 17 · La farmacia — HORA 118 — APROBADO (autorización fija; cierre de temporada 2-dic) — PRODUCIDA (rama B, 5-dic)
 Apertura A (incorrecta en la 16): «Esperáis. A medianoche, tu abuela ya no puede hablar. Don Ramón pide una ambulancia por la radio. Con un ictus, cada minuto cuenta: apuntar la hora y pedir ayuda ya.»
 Apertura B (correcta en la 16): «Apuntas la hora: once y diez. Don Ramón pide una ambulancia: "Posible ictus, empezó a las once y diez". Esa hora ayuda al hospital a decidir el tratamiento.»
 Gancho: LA FARMACIA, CERRADA.|LA VECINA OFRECE SUS PASTILLAS.

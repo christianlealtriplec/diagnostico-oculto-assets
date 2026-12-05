@@ -1,7 +1,7 @@
 {
   "temporada": "t1",
   "titulo": "72 horas sin luz",
-  "ultima_parte_programada": 16,
+  "ultima_parte_programada": 17,
   "partes": {
     "1": {
       "titulo": "Se va la luz",
@@ -560,10 +560,43 @@
       "publicacion": "2026-12-03T18:00:00+01:00",
       "estado": "programada 3-dic 18:00 (YT hB1LTzO2bhY privado→público 18:00; TikTok scheduled 18:00); IG lo publica la tarea 18:05 desde YouTube",
       "creditos": 36,
-      "votos": null,
-      "rama_ganadora": null,
+      "votos": {
+        "A": 0,
+        "B": 0,
+        "fuente": "YouTube (0 comentarios)"
+      },
+      "rama_ganadora": "B",
       "ig_permalink": "https://www.instagram.com/reel/DgfoOnmB1Ws/",
       "ig_media_id": "18126836156289147"
+    },
+    "17": {
+      "titulo": "La farmacia",
+      "apertura": "B",
+      "nota": "Votos P16: 0 (YT) → <10, gana la correcta (B). Sin escalada; salud sin cambios. Personaje nuevo: vecina() en tools/draw.py (vecina del bajo).",
+      "decision": {
+        "A": "Aceptar sus pastillas",
+        "B": "Ir al punto sanitario",
+        "correcta": "B"
+      },
+      "voz_url": "https://assets.vidiq.com/voiceovers/4065b5e6-8066-45ac-a648-6f0f86e15b82/9e6ce54b-519b-4896-a880-37b843f97468.mp3",
+      "voz_segundos": 59.2,
+      "duracion": 61.7,
+      "video_final": "https://assets.vidiq.com/compositions/4065b5e6-8066-45ac-a648-6f0f86e15b82/xmh26hj985o81do1us4z8f65.mp4",
+      "upload_id": "26dc9369-f9f3-4912-9402-08f649854cbe",
+      "caption_ig": "📺 72 horas sin luz · Parte 17: La farmacia\nPOV: la farmacia está cerrada, a tu tío le arde el brazo… y la vecina te ofrece sus antibióticos.\n📂 ¿Te has perdido algo? Empieza por la Parte 01 en el perfil.\n¿Qué harías tú?\n\n🗳️ VOTA EN COMENTARIOS: A) Aceptar sus pastillas / B) Ir al punto sanitario · Responde con A o B. La Parte 18, en dos días, según lo que gane.\n\nContenido generado con IA.\nFicción con fines educativos. No sustituye una consulta médica. Ante una urgencia, llama al 112.\n\n#72horassinluz #apagon #primerosauxilios #supervivencia #salud #diagnosticooculto",
+      "vidiq_post_id": "689c27c3-7228-4a6e-b6e0-bf474f790d27",
+      "vidiq_borrador": {
+        "postId": "689c27c3-7228-4a6e-b6e0-bf474f790d27",
+        "revision": "55a54128-69f0271a",
+        "youtube_publicationId": "83d914a2-2543-4787-b9cc-a84c9b1821e2",
+        "tiktok_publicationId": "c6f297c6-f306-4e81-9fab-a5dbfab8da55"
+      },
+      "youtube_url": "https://www.youtube.com/watch?v=JGzXQDYQrpw",
+      "publicacion": "2026-12-05T18:00:00+01:00",
+      "estado": "programada 5-dic 18:00 (YT JGzXQDYQrpw privado→público 18:00; TikTok scheduled 18:00); IG lo publica la tarea 18:05 desde YouTube",
+      "creditos": 35,
+      "votos": null,
+      "rama_ganadora": null
     }
   },
   "recursos": {
@@ -582,7 +615,7 @@
   "mochila": [
     "+ TU TÍO",
     "+ RADIO",
-    "- FURGONETA ABAJO",
+    "- BRAZO INFECTADO",
     "- CASI SIN COMIDA"
   ],
   "series": {
