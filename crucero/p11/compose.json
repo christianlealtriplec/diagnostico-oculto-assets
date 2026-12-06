@@ -1,0 +1,689 @@
+{
+ "format": "vertical",
+ "scenes": [
+  {
+   "source": "https://videos.pexels.com/video-files/41202351/17648622_1080_1920_30fps.mp4",
+   "type": "video",
+   "duration": 2.48
+  },
+  {
+   "source": "https://videos.pexels.com/video-files/38811222/16497025_1080_1920_120fps.mp4",
+   "type": "video",
+   "duration": 3.22,
+   "transitionIn": {
+    "kind": "fade",
+    "duration": 0.3
+   }
+  },
+  {
+   "source": "https://videos.pexels.com/video-files/39872733/17004035_1080_1920_30fps.mp4",
+   "type": "video",
+   "duration": 4.4,
+   "transitionIn": {
+    "kind": "dip_to_black",
+    "duration": 0.4
+   }
+  },
+  {
+   "source": "https://videos.pexels.com/video-files/34208169/14498612_1080_1920_25fps.mp4",
+   "type": "video",
+   "duration": 2.54,
+   "transitionIn": {
+    "kind": "fade",
+    "duration": 0.3
+   }
+  },
+  {
+   "source": "https://videos.pexels.com/video-files/39661168/16907265_1080_1920_50fps.mp4",
+   "type": "video",
+   "duration": 1.24
+  },
+  {
+   "source": "https://videos.pexels.com/video-files/18468317/18468317-hd_1080_1920_30fps.mp4",
+   "type": "video",
+   "duration": 2.66,
+   "transitionIn": {
+    "kind": "fade",
+    "duration": 0.3
+   }
+  },
+  {
+   "source": "https://videos.pexels.com/video-files/6998653/6998653-hd_1080_1920_25fps.mp4",
+   "type": "video",
+   "duration": 1.3
+  },
+  {
+   "source": "https://videos.pexels.com/video-files/8458510/8458510-hd_1080_2048_25fps.mp4",
+   "type": "video",
+   "duration": 2.54
+  },
+  {
+   "source": "https://videos.pexels.com/video-files/7279032/7279032-hd_1080_1920_25fps.mp4",
+   "type": "video",
+   "duration": 1.25
+  },
+  {
+   "source": "https://videos.pexels.com/video-files/39918565/17032444_1080_1920_60fps.mp4",
+   "type": "video",
+   "duration": 3.28,
+   "transitionIn": {
+    "kind": "dip_to_black",
+    "duration": 0.4
+   }
+  },
+  {
+   "source": "https://videos.pexels.com/video-files/28709421/12457750_1080_1920_30fps.mp4",
+   "type": "video",
+   "duration": 2.73
+  },
+  {
+   "source": "https://videos.pexels.com/video-files/6998655/6998655-hd_1080_1920_25fps.mp4",
+   "type": "video",
+   "duration": 2.04,
+   "transitionIn": {
+    "kind": "fade",
+    "duration": 0.3
+   }
+  },
+  {
+   "source": "https://videos.pexels.com/video-files/7279743/7279743-hd_1080_1920_25fps.mp4",
+   "type": "video",
+   "duration": 1.98
+  },
+  {
+   "source": "https://ai-thumbnails.s3.amazonaws.com/editor/4065b5e6-8066-45ac-a648-6f0f86e15b82/98a941fa-c2b9-46f8-894e-70212240d71d.jpeg",
+   "type": "image",
+   "duration": 1.8,
+   "kenBurns": {
+    "from": {
+     "scale": 1.0,
+     "x": 0.5,
+     "y": 0.42
+    },
+    "to": {
+     "scale": 1.08,
+     "x": 0.5,
+     "y": 0.4
+    }
+   },
+   "transitionIn": {
+    "kind": "fade",
+    "duration": 0.3
+   }
+  },
+  {
+   "source": "https://ai-thumbnails.s3.amazonaws.com/editor/4065b5e6-8066-45ac-a648-6f0f86e15b82/98a941fa-c2b9-46f8-894e-70212240d71d.jpeg",
+   "type": "image",
+   "duration": 1.92,
+   "kenBurns": {
+    "from": {
+     "scale": 1.15,
+     "x": 0.5,
+     "y": 0.38
+    },
+    "to": {
+     "scale": 1.28,
+     "x": 0.5,
+     "y": 0.36
+    }
+   }
+  },
+  {
+   "source": "https://videos.pexels.com/video-files/13801255/13801255-hd_1080_1920_24fps.mp4",
+   "type": "video",
+   "duration": 1.67,
+   "transitionIn": {
+    "kind": "dip_to_black",
+    "duration": 0.4
+   }
+  },
+  {
+   "source": "https://videos.pexels.com/video-files/7230311/7230311-hd_1080_1920_25fps.mp4",
+   "type": "video",
+   "duration": 1.98
+  },
+  {
+   "source": "https://videos.pexels.com/video-files/15689201/15689201-hd_1080_1920_24fps.mp4",
+   "type": "video",
+   "duration": 3.9,
+   "transitionIn": {
+    "kind": "fade",
+    "duration": 0.3
+   }
+  },
+  {
+   "source": "https://ai-thumbnails.s3.amazonaws.com/editor/4065b5e6-8066-45ac-a648-6f0f86e15b82/fd3a7999-5d56-41dd-bb22-69dca8c3d8ff.jpeg",
+   "type": "image",
+   "duration": 1.25,
+   "kenBurns": {
+    "from": {
+     "scale": 1.0,
+     "x": 0.5,
+     "y": 0.42
+    },
+    "to": {
+     "scale": 1.1,
+     "x": 0.5,
+     "y": 0.4
+    }
+   }
+  },
+  {
+   "source": "https://videos.pexels.com/video-files/8166014/8166014-hd_1080_2048_25fps.mp4",
+   "type": "video",
+   "duration": 3.97,
+   "transitionIn": {
+    "kind": "fade",
+    "duration": 0.3
+   }
+  },
+  {
+   "source": "https://videos.pexels.com/video-files/4604026/4604026-hd_1080_1920_27fps.mp4",
+   "type": "video",
+   "duration": 2.04
+  },
+  {
+   "source": "https://videos.pexels.com/video-files/7251759/7251759-hd_1080_1920_25fps.mp4",
+   "type": "video",
+   "duration": 3.9,
+   "transitionIn": {
+    "kind": "dip_to_black",
+    "duration": 0.4
+   }
+  },
+  {
+   "source": "https://videos.pexels.com/video-files/35072027/14856546_1080_1920_30fps.mp4",
+   "type": "video",
+   "duration": 2.91
+  },
+  {
+   "source": "https://videos.pexels.com/video-files/5097124/5097124-hd_1080_1920_30fps.mp4",
+   "type": "video",
+   "duration": 3.72
+  },
+  {
+   "source": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/lista.png",
+   "type": "image",
+   "duration": 4.71,
+   "kenBurns": {
+    "from": {
+     "scale": 1.0,
+     "x": 0.5,
+     "y": 0.45
+    },
+    "to": {
+     "scale": 1.05,
+     "x": 0.5,
+     "y": 0.45
+    }
+   },
+   "transitionIn": {
+    "kind": "dip_to_black",
+    "duration": 0.4
+   }
+  },
+  {
+   "source": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/lista2.png",
+   "type": "image",
+   "duration": 1.55,
+   "kenBurns": {
+    "from": {
+     "scale": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "to": {
+     "scale": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   }
+  },
+  {
+   "source": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/lista3.png",
+   "type": "image",
+   "duration": 1.98,
+   "kenBurns": {
+    "from": {
+     "scale": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "to": {
+     "scale": 1.06,
+     "x": 0.5,
+     "y": 0.5
+    }
+   }
+  },
+  {
+   "source": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/sanz.png",
+   "type": "image",
+   "duration": 1.8,
+   "kenBurns": {
+    "from": {
+     "scale": 1.0,
+     "x": 0.5,
+     "y": 0.45
+    },
+    "to": {
+     "scale": 1.06,
+     "x": 0.5,
+     "y": 0.42
+    }
+   },
+   "transitionIn": {
+    "kind": "fade",
+    "duration": 0.3
+   }
+  },
+  {
+   "source": "https://ai-thumbnails.s3.amazonaws.com/editor/4065b5e6-8066-45ac-a648-6f0f86e15b82/13a55cbe-ad2c-48f9-a935-e566a67a7a83.jpeg",
+   "type": "image",
+   "duration": 4.54,
+   "kenBurns": {
+    "from": {
+     "scale": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "to": {
+     "scale": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "transitionIn": {
+    "kind": "dip_to_black",
+    "duration": 0.4
+   }
+  }
+ ],
+ "overlays": [
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L_vineta.png",
+   "start": 0,
+   "duration": 75.33,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L_portada.png",
+   "start": 0,
+   "duration": 2.2,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L00.png",
+   "start": 2.2,
+   "duration": 0.28,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L01.png",
+   "start": 2.48,
+   "duration": 3.22,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L02.png",
+   "start": 5.7,
+   "duration": 4.4,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L03.png",
+   "start": 10.1,
+   "duration": 2.54,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L04.png",
+   "start": 12.64,
+   "duration": 1.24,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L05.png",
+   "start": 13.88,
+   "duration": 2.66,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L06.png",
+   "start": 16.54,
+   "duration": 1.3,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L07.png",
+   "start": 17.85,
+   "duration": 2.54,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L08.png",
+   "start": 20.39,
+   "duration": 1.25,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L09.png",
+   "start": 21.64,
+   "duration": 3.28,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L10.png",
+   "start": 24.92,
+   "duration": 2.73,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L11.png",
+   "start": 27.65,
+   "duration": 2.04,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L12.png",
+   "start": 29.69,
+   "duration": 1.98,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L13.png",
+   "start": 31.67,
+   "duration": 1.8,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L14.png",
+   "start": 33.47,
+   "duration": 1.92,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L15.png",
+   "start": 35.39,
+   "duration": 1.67,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L16.png",
+   "start": 37.07,
+   "duration": 1.98,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L17.png",
+   "start": 39.05,
+   "duration": 3.9,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L18.png",
+   "start": 42.95,
+   "duration": 1.25,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L19.png",
+   "start": 44.2,
+   "duration": 3.97,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L20.png",
+   "start": 48.17,
+   "duration": 2.04,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L21.png",
+   "start": 50.21,
+   "duration": 3.9,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L22.png",
+   "start": 54.12,
+   "duration": 2.91,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L23.png",
+   "start": 57.03,
+   "duration": 3.72,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L24.png",
+   "start": 60.75,
+   "duration": 4.71,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L25.png",
+   "start": 65.46,
+   "duration": 1.55,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L26.png",
+   "start": 67.01,
+   "duration": 1.98,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L27.png",
+   "start": 68.99,
+   "duration": 1.8,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "kind": "image",
+   "src": "https://raw.githubusercontent.com/christianlealtriplec/diagnostico-oculto-assets/main/crucero/p11/L28.png",
+   "start": 70.79,
+   "duration": 4.54,
+   "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+   }
+  }
+ ],
+ "voiceover": {
+  "audioUrl": "https://assets.vidiq.com/voiceovers/4065b5e6-8066-45ac-a648-6f0f86e15b82/e5dde49e-f586-4976-8441-457990dfe089.mp3",
+  "volume": 1.1
+ },
+ "music": {
+  "audioUrl": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/4065b5e6-8066-45ac-a648-6f0f86e15b82/74581a90-9381-4108-9197-4193bd755598.wav",
+  "volume": 0.7,
+  "duckTo": 0.25,
+  "fadeMs": 400
+ },
+ "captions": {
+  "style": "none"
+ }
+}
