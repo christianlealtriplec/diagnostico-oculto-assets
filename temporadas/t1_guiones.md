@@ -202,7 +202,7 @@ Mochila: + TU TÍO · + RADIO · - BRAZO INFECTADO · - CASI SIN COMIDA.
 Marcador: si en la 16 ganó A → CARMEN −1.
 Correcta: B. Lección: no compartir medicamentos con receta: que vea la herida un sanitario (punto sanitario).
 
-## Parte 18 · La escalera — HORA 124 — APROBADO (autorización fija; cierre de temporada 2-dic)
+## Parte 18 · La escalera — HORA 124 — APROBADO (autorización fija; cierre de temporada 2-dic) — PRODUCIDA (rama B, 7-dic)
 Apertura A (incorrecta en la 17): «Se toma dos pastillas. Por la tarde, ronchas por todo el cuerpo: alergia a un antibiótico que no era para él. En el punto sanitario le cambian el tratamiento. Las pastillas con receta son de quien las recibe.»
 Apertura B (correcta en la 17): «En el punto sanitario le limpian la herida, le ponen la vacuna del tétanos y le dan su propio tratamiento. Las pastillas con receta son de quien las recibe.»
 Gancho: SE CAE DE LA ESCALERA.|Y EL BRAZO TIENE UNA CURVA.
