@@ -538,3 +538,35 @@ def vecina(cx=540, cy=900, s=1.0, mood="worry", hold=None):
                   '<ellipse cx="578" cy="985" rx="30" ry="26" fill="url(#skin)"/>'
                   '<rect x="532" y="920" width="18" height="70" rx="9" fill="url(#skin)" stroke="#b98a66" stroke-width="3"/>')
     return _woman(cx, cy, s, body, back, front, mood, extra)
+
+
+def guardia_civil(cx=540, cy=900, s=1.0, mood="serious", notebook=False):
+    """Guardia civil (Parte 18): 40 años, pelo corto castaño, uniforme verde oliva con gorra verde,
+    chaleco reflectante amarillo encima. Sin insignias reales. mood: "serious" | "talk".
+    notebook: libreta y bolígrafo en la mano (apunta)."""
+    t = f'transform="translate({cx} {cy}) scale({s}) translate(-540 -900)"'
+    mouth = ('<ellipse cx="540" cy="972" rx="26" ry="20" fill="#260f0c"/>' if mood == "talk"
+             else '<path d="M 512 974 L 568 974" stroke="#5a2e26" stroke-width="8" stroke-linecap="round"/>')
+    nb = ('<path d="M 700 1150 C 760 1120, 780 1060, 760 1010" stroke="#3f5a3a" stroke-width="74" fill="none" stroke-linecap="round"/>'
+          '<g transform="rotate(-10 700 980)"><rect x="620" y="900" width="170" height="210" rx="8" fill="#f3ecd6" stroke="#5a4a2a" stroke-width="6"/>'
+          '<path d="M 645 950 L 760 950 M 645 990 L 765 990 M 645 1030 L 740 1030" stroke="#6b6f78" stroke-width="6"/></g>'
+          '<ellipse cx="760" cy="1020" rx="40" ry="32" fill="url(#skin)"/>'
+          '<path d="M 330 1200 C 360 1100, 520 1060, 640 1020" stroke="#3f5a3a" stroke-width="70" fill="none" stroke-linecap="round"/>'
+          '<rect x="610" y="960" width="16" height="110" rx="6" fill="#1f3a8a" transform="rotate(30 618 1015)"/>'
+          '<ellipse cx="640" cy="1030" rx="36" ry="28" fill="url(#skin)"/>') if notebook else ""
+    return (f'<g {t}>'
+            '<path d="M 345 1540 C 345 1190, 425 1080, 540 1070 C 655 1080, 735 1190, 735 1540 Z" fill="#3f5a3a"/>'
+            '<path d="M 380 1540 L 385 1180 C 420 1120, 470 1095, 505 1088 L 540 1180 L 575 1088 C 610 1095, 660 1120, 695 1180 L 700 1540 Z" fill="#d8e83a"/>'
+            '<rect x="383" y="1330" width="314" height="30" fill="#c9ccd2"/><rect x="383" y="1420" width="314" height="30" fill="#c9ccd2"/>'
+            '<path d="M 505 1088 L 540 1180 L 575 1088" fill="#2f4630"/>'
+            '<rect x="420" y="1230" width="90" height="40" rx="6" fill="#2f4630"/>'
+            f'{nb}<rect x="505" y="965" width="70" height="110" fill="{PAL["skin_d"]}"/>'
+            '<ellipse cx="540" cy="880" rx="115" ry="135" fill="url(#skin)"/>'
+            '<path d="M 425 825 C 425 720, 480 680, 540 680 C 600 680, 655 720, 655 825 Z" fill="#33502f"/>'
+            '<path d="M 420 815 C 480 835, 600 835, 660 815 L 690 850 C 600 875, 480 875, 400 850 Z" fill="#1f2f1d"/>'
+            '<rect x="515" y="720" width="50" height="40" rx="6" fill="#c9a24a" opacity="0.7"/>'
+            '<path d="M 472 868 L 520 872 M 608 868 L 560 872" stroke="#3a2a20" stroke-width="11" stroke-linecap="round"/>'
+            '<ellipse cx="497" cy="895" rx="11" ry="13" fill="#2b211c"/><ellipse cx="583" cy="895" rx="11" ry="13" fill="#2b211c"/>'
+            f'<path d="M 540 900 L 530 940 L 552 940" stroke="{PAL["skin_d"]}" stroke-width="6" fill="none"/>'
+            f'{mouth}'
+            f'<ellipse cx="424" cy="895" rx="17" ry="28" fill="{PAL["skin_d"]}"/><ellipse cx="656" cy="895" rx="17" ry="28" fill="{PAL["skin_d"]}"/></g>')
