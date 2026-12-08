@@ -666,7 +666,7 @@
     "crucero": {
       "guiones": "temporadas/crucero_guiones.md",
       "carpeta": "crucero",
-      "ultima_parte_programada": 11,
+      "ultima_parte_programada": 12,
       "listo": true,
       "nota": "Piloto validado el 13/11. La tarea produce cada parte solo si su guion está aprobado (sin «BORRADOR»).",
       "voz_id": "EXAVITQu4vr4xnSDxMaL",
@@ -909,6 +909,27 @@
           "estado": "programada 6-dic 18:00 (YT privado→público 18:00 + TikTok vidIQ); IG lo publica la tarea de las 18:05",
           "ig_permalink": "https://www.instagram.com/reel/DgnWo8KB8CT/",
           "ig_media_id": "18104559407530884"
+        },
+        "12": {
+          "titulo": "Todavía estoy aquí (FINAL)",
+          "publicacion": "2026-12-08T18:00:00+01:00",
+          "guion": "v3 (final adelantado, autorización fija)",
+          "video_final": "https://assets.vidiq.com/compositions/4065b5e6-8066-45ac-a648-6f0f86e15b82/ql3uvkjbl2tcefkfsxl7u03z.mp4",
+          "duracion": 74.11,
+          "voz_url": "https://assets.vidiq.com/voiceovers/4065b5e6-8066-45ac-a648-6f0f86e15b82/3098be5c-f512-4c33-a12e-be8fdb2bd07c.mp3",
+          "voz_segundos": 70.61,
+          "upload_id": "650222c0-fb94-4589-ae71-e2fa7bba9fb8",
+          "vidiq_post_id": "36b60055-54a8-42a6-a12c-82d7d79e85b3",
+          "vidiq_borrador": {
+            "revision": "42f6c235-47c0fc87",
+            "youtube_publicationId": "f6d935c1-f975-4ef5-b79b-6d6338338f4a",
+            "tiktok_publicationId": "1892c17c-3162-4c5e-8241-cd70b517d62c"
+          },
+          "youtube_url": "https://www.youtube.com/watch?v=hDTcCdnIV08",
+          "caption_ig": "🚢 El crucero que regresó vacío · Parte 12: Todavía estoy aquí (FINAL)\nLa foto que nadie pudo hacer escondía un mensaje. Volvimos al barco con linternas… y alguien seguía allí.\n📂 ¿Te has perdido algo? Empieza por la Parte 01 en el perfil.\n¿Qué crees que pasó? Te leo en comentarios.\n\n🕵️ Expediente cerrado… ¿o no? Fin de la temporada. ¿Quieres una segunda? Dínoslo en comentarios 👇\n\nContenido generado con IA.\nFicción: barco, naviera, laboratorio (Orfeo Biotech), isla y personajes inventados. Ficción con fines educativos. No sustituye una consulta médica. Ante una urgencia, llama al 112.\nImágenes de archivo: Pexels (M, cottonbro studio, ibnu cipta, Kindel Media, KATRIN BOLOVTSOVA, RDNE Stock project y autores de las partes anteriores).\n\n#elcruceroqueregresovacio #misterio #crucero #expedientepersefone #historiasdemisterio #diagnosticooculto",
+          "imagenes_nuevas": [],
+          "creditos": 40,
+          "estado": "programada 8-dic 18:00 (YT privado→público 18:00 + TikTok vidIQ); IG lo publica la tarea de las 18:05. FINAL de la serie."
         }
       },
       "barco_maestro": {
